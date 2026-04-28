@@ -20,7 +20,7 @@
 
 title: Kristen's COMP110 Final EX09
 email: kdsesay@unc.edu
-description: My fianl COMP110 Exercise Website # this means to ignore newlines until "baseurl:"
+description: My final COMP110 Exercise Website # this means to ignore newlines until "baseurl:"
 baseurl: "/-kdsesay-.github.io-comp110-ex09-" # the subpath of your site, e.g. /blog
 url: "https://kdsesay.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: 
